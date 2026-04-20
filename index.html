@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free PPL Ground School — Private Pilot Licence theory study tool covering aerodynamics, meteorology, navigation, air law, aircraft systems, human factors and more.">
+  <meta name="theme-color" content="#080f1c">
+  <title>PPL Ground School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-logo" style="cursor:pointer" onclick="App.renderHome()">
+      PPL <span>Ground</span> School
+    </div>
+    <div class="header-meta">Private Pilot Licence Theory</div>
+  </header>
+
+  <!-- Main layout -->
+  <div class="main-layout">
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+      <!-- Built by JS -->
+    </nav>
+
+    <!-- Content -->
+    <main class="content-area">
+
+      <!-- VIEW: Home -->
+      <div class="view active" id="viewHome">
+        <div class="welcome-hero">
+          <div class="hero-title">Your PPL<br><span>Ground School</span></div>
+          <div class="hero-subtitle">Everything you need to master PPL theory — free, offline-ready, and built for pilots.</div>
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="stat-num" id="statTopics">—</div>
+              <div class="stat-label">Topics</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num" id="statLessons">—</div>
+              <div class="stat-label">Lessons</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num" id="statQuestions">—</div>
+              <div class="stat-label">Quiz Questions</div>
+            </div>
+          </div>
+          <div class="topic-cards" id="homeTopicCards">
+            <!-- Built by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW: Topic / Lesson / Quiz (all rendered here dynamically) -->
+      <div class="view" id="viewTopic">
+        <!-- Rendered by JS -->
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script src="data/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
